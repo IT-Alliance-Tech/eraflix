@@ -192,7 +192,7 @@ export default function SlotsPage() {
             sx={{ ml: 1 }}
             label={`${selectedScreen.location.name}${selectedScreen.location.address?.city ? `, ${selectedScreen.location.address.city}` : ''}`}
           />
-        )}
+        )} 
 
         <FormControl size="small" sx={{ minWidth: 260, ml: 2 }}>
           <InputLabel id="screen-label">Screen</InputLabel>
